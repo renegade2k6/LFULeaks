@@ -6571,6 +6571,770 @@
           ]
         }
       ]
+    },
+    {
+      "update_id": "2026-11-17_04-37-57",
+      "manifest": {
+        "images_added": 143,
+        "reports": [
+          "version_summary.md",
+          "version_details.md",
+          "version_update_summary.md",
+          "new_images.md"
+        ],
+        "source": "android",
+        "tables_added": 0,
+        "tables_changed": 22,
+        "tables_removed": 0
+      },
+      "confirmed_new": [],
+      "changed_existing": [
+        "Kid · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.",
+        "Adult · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.",
+        "Kid · Black Goat; Desc=821300015 A rare black goat. It has a short growth time and a relatively low buyback value.",
+        "Adult · Black Goat; Desc=821300015 A rare black goat. It has a short growth time and a relatively low buyback value.",
+        "Kid · Black-and-White Goat; Desc=821300016 A rare black-and-white goat. It has an average growth time and decent buyback value.",
+        "Adult · Black-and-White Goat; Desc=821300016 A rare black-and-white goat. It has an average growth time and decent buyback value.",
+        "Kid · Brown Spotted Goat; Desc=821300017 A precious brown spotted goat. It has a long growth time and a relatively high acquisition value.",
+        "Adult · Brown Spotted Goat; Desc=821300017 A precious brown spotted goat. It has a long growth time and a relatively high acquisition value.",
+        "Kid · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.",
+        "Adult · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.",
+        "Halo Select Chest;"
+      ],
+      "groups": [],
+      "unlinked_groups": [
+        {
+          "title": "Frame Rewards",
+          "summary": "Avatar frame and reward-frame assets linked to cosmetic or item data.",
+          "status": "Found but not active yet",
+          "entries": [],
+          "images": [
+            {
+              "filename": "icon_item_Frame_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_Frame_shengdanjie2612_b.png",
+              "active": false,
+              "uses": []
+            }
+          ]
+        },
+        {
+          "title": "Unclassified Images",
+          "summary": "Images found in this update that are not linked to changed game data and do not have enough filename evidence for a stronger group.",
+          "status": "Found but not active yet",
+          "entries": [],
+          "images": [
+            {
+              "filename": "ActBigPictureGiftPackBGChristmas2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActSignInBattlePassChristmas2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "balloon_img_blue.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "balloon_img_green.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "balloon_img_purple.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "balloon_img_red.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "banner_diancangtujian.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_bp_Christmas_2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas2026_Battle.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas2026_CenterEnter.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas2026_TaskSub.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_check_in2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab04.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab05.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab06.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_fuhuojie_tab07.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_Seven_day_collection.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas_Store2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bt_Christmas_rukou_buqian.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_diancang_off1.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_diancang_off4.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_diancang_on1.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_diancang_on4.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_jindian_off.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_jindian_on.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_sousuo4.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "button_sousuosuo.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "Christmas2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Dearner_quirky.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Galaned_weak.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Kael_tired.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Kaya_confused.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Tengyuan_surprise.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "emoji_Tika_Wink.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Darian_body.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Darian_helmet.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Darian_jewelry.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Darian_weapon.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Hanna_body.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Hanna_helmet.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Hanna_jewelry.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Hanna_weapon.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Logan_body.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Logan_helmet.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Logan_jewelry.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Logan_weapon.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Sasha_body.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Sasha_helmet.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Sasha_jewelry.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "equip_Sasha_weapon.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_head_PoppyPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_head_YolandaPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_skin_Poppy.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_skin_PoppyPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_skin_Yolanda.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "hero_skin_YolandaPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_balloon_img_blue.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_baohuzhaoChristmas2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas2026_collection.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas2026_collection_res.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "Icon_Christmas2026_entrance.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_2026_box_1.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_2026_box_2.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_2026_box_3.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_2026_socks.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_2026_title.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_Christmas_Store2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_luckyBalloon_01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_mingpai_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "Icon_qiqiu3_Entrance_1.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_skin_PoppyPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_skin_YolandaPlus.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_Talk_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_xingjunhen_Christmas2026.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_zhanlijizeng.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_BG_mian_qiqiu2.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_04.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_06.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas2026_09.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bp_Christmas_2026_pack.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_bpChristmas_2026_tab.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_Christmas_dhsd_dk.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_Christmas_dhsd_dk02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_Christmas_dhsd_dk03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_Christmas_qiandaotiao.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_Christmas_qiandaotiaoliang.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_11.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_13.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_14.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_15.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_16.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_18.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_23.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_24.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_26.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_7.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_daqiqiu_9.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_fangdajing.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_qiqiu3_Tab01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_qiqiu3_Tab02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_qiqiu4_Tab01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_qiqiu4_Tab02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_shaixuankuang.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_shaixuankuang_da.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_shaixuankuang_duigou.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_sousuo.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_sousuo2.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_waixian_gaizhuangche_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "item_guashi_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "item_mingpian_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_game_info02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_game_main01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_game_main02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_rank01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_rank02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_rank03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_rank04.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_bg_record.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_btn_green.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_btn_next.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_btn_record.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_btn_yellow.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_img_change.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_tab_bg_main01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_tab_bg_main02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "LB_tag_free.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "mingpian_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ui_chouka_PoppyPlus_01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ui_chouka_PoppyPlus_02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ui_chouka_YolandaPlus_01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ui_chouka_YolandaPlus_02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_mingpai_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_Talk_qipao_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UIFormation_gaizhuangche_shengdanjie2612.png",
+              "active": false,
+              "uses": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "archive": [
@@ -6806,6 +7570,15 @@
       "images": 59,
       "linked": 4,
       "tables": 37,
+      "source": "generated"
+    },
+    {
+      "date": "2026-11-17",
+      "href": "updates/2026-11-17/index.html",
+      "summary": "Grouped image and game-data status",
+      "images": 143,
+      "linked": 0,
+      "tables": 22,
       "source": "generated"
     }
   ]

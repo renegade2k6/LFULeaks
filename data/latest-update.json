@@ -1,7 +1,7 @@
 {
-  "update_id": "2026-11-03_04-41-53",
+  "update_id": "2026-11-17_04-37-57",
   "manifest": {
-    "images_added": 59,
+    "images_added": 143,
     "reports": [
       "version_summary.md",
       "version_details.md",
@@ -10,98 +10,24 @@
     ],
     "source": "android",
     "tables_added": 0,
-    "tables_changed": 37,
+    "tables_changed": 22,
     "tables_removed": 0
   },
-  "confirmed_new": [
-    "Autumn Feast",
-    "Auliya",
-    "Sala"
-  ],
+  "confirmed_new": [],
   "changed_existing": [
-    "Firework Prep",
-    "Mysterious Fireworks Show",
-    "Fireworks Making",
-    "Light Fireworks",
-    "Light Fireworks",
-    "War Beast Challenge",
-    "War Beast Joins the Fight",
-    "War Beast Shop",
-    "Rebuild Homeland",
-    "Mass Construction",
-    "Construction Prep",
-    "Blueprint Design",
-    "Masterpiece",
-    "Hero Growth",
-    "Call for Heroes",
-    "Zombie Queen Is Here",
-    "Unrivaled Strength",
-    "Ultimate Weapon Extension",
-    "Enhanced Ultimate Weapon",
-    "Military Drill",
-    "Rebuild Homeland",
-    "Mass Construction",
-    "Construction Prep",
-    "Blueprint Design"
+    "Kid · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.",
+    "Adult · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.",
+    "Kid · Black Goat; Desc=821300015 A rare black goat. It has a short growth time and a relatively low buyback value.",
+    "Adult · Black Goat; Desc=821300015 A rare black goat. It has a short growth time and a relatively low buyback value.",
+    "Kid · Black-and-White Goat; Desc=821300016 A rare black-and-white goat. It has an average growth time and decent buyback value.",
+    "Adult · Black-and-White Goat; Desc=821300016 A rare black-and-white goat. It has an average growth time and decent buyback value.",
+    "Kid · Brown Spotted Goat; Desc=821300017 A precious brown spotted goat. It has a long growth time and a relatively high acquisition value.",
+    "Adult · Brown Spotted Goat; Desc=821300017 A precious brown spotted goat. It has a long growth time and a relatively high acquisition value.",
+    "Kid · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.",
+    "Adult · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.",
+    "Halo Select Chest;"
   ],
-  "groups": [
-    {
-      "title": "Other Linked Images",
-      "summary": "Images referenced by changed game data but not confidently grouped yet.",
-      "status": "Linked in game data",
-      "entries": [],
-      "images": [
-        {
-          "filename": "banner_tab_Thanksgiving2026.png",
-          "active": true,
-          "uses": [
-            {
-              "table": "Activity_panelTable.json",
-              "row_id": "273230",
-              "field": "ActivityBanner",
-              "label": "Event panel #273230 - ActivityBanner"
-            }
-          ]
-        },
-        {
-          "filename": "bg_bp_garden_gangenjie.png",
-          "active": true,
-          "uses": [
-            {
-              "table": "Activity_panelTable.json",
-              "row_id": "273230",
-              "field": "BgPic",
-              "label": "Event panel #273230 - BgPic"
-            }
-          ]
-        },
-        {
-          "filename": "icon_Thanksgiving2026_bp_chest03.png",
-          "active": true,
-          "uses": [
-            {
-              "table": "GoodsTable.json",
-              "row_id": "8999849",
-              "field": "Icon",
-              "label": "Item #8999849 - Icon"
-            }
-          ]
-        },
-        {
-          "filename": "icon_Thanksgiving2026_dhsd_beike2.png",
-          "active": true,
-          "uses": [
-            {
-              "table": "GoodsTable.json",
-              "row_id": "8999850",
-              "field": "Icon",
-              "label": "Item #8999850 - Icon"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "groups": [],
   "unlinked_groups": [
     {
       "title": "Frame Rewards",
@@ -110,12 +36,12 @@
       "entries": [],
       "images": [
         {
-          "filename": "icon_item_Frame_ganenjie2611.png",
+          "filename": "icon_item_Frame_shengdanjie2612.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "UI_Frame_ganenjie2611_a.png",
+          "filename": "UI_Frame_shengdanjie2612_b.png",
           "active": false,
           "uses": []
         }
@@ -128,267 +54,707 @@
       "entries": [],
       "images": [
         {
-          "filename": "ActBigPictureGiftPackBGthanking2026.png",
+          "filename": "ActBigPictureGiftPackBGChristmas2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "ActSignInBattlePassthanking2026.png",
+          "filename": "ActSignInBattlePassChristmas2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_thanking2026_battle.png",
+          "filename": "balloon_img_blue.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_thanking_check_in2026.png",
+          "filename": "balloon_img_green.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_thanking_Seven_day_collection.png",
+          "filename": "balloon_img_purple.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_thanking_Store2026.png",
+          "filename": "balloon_img_red.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie.png",
+          "filename": "banner_diancangtujian.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie_tab01.png",
+          "filename": "bg_bp_Christmas_2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie_tab02.png",
+          "filename": "bg_Christmas2026_Battle.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie_tab03.png",
+          "filename": "bg_Christmas2026_CenterEnter.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie_tab04.png",
+          "filename": "bg_Christmas2026_TaskSub.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bg_Thanksgiving_fuhuojie_tab05.png",
+          "filename": "bg_Christmas_check_in2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "bt_thanking_rukou_buqian.png",
+          "filename": "bg_Christmas_fuhuojie_tab01.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_B_BottleGreen.png",
+          "filename": "bg_Christmas_fuhuojie_tab02.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_B_BottlePurple.png",
+          "filename": "bg_Christmas_fuhuojie_tab03.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_B_BottleRed.png",
+          "filename": "bg_Christmas_fuhuojie_tab04.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_B_BottleYellow.png",
+          "filename": "bg_Christmas_fuhuojie_tab05.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_C_Cut.png",
+          "filename": "bg_Christmas_fuhuojie_tab06.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Buff_F_FireUp.png",
+          "filename": "bg_Christmas_fuhuojie_tab07.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "icon_bp_garden_angenjie_title.png",
+          "filename": "bg_Christmas_Seven_day_collection.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "ICON_ganenjie2611.png",
+          "filename": "bg_Christmas_Store2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "ICON_mingpai_ganenjie2611.png",
+          "filename": "bt_Christmas_rukou_buqian.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "ICON_Talk_ganenjie2611.png",
+          "filename": "button_diancang_off1.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Icon_Thanksgiving2026_entrance.png",
+          "filename": "button_diancang_off4.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "icon_Thanksgiving2026_Store2026.png",
+          "filename": "button_diancang_on1.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "image_Thanksgiving2026_bg_task.png",
+          "filename": "button_diancang_on4.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_angenjie_11.png",
+          "filename": "button_jindian_off.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_01.png",
+          "filename": "button_jindian_on.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_02.png",
+          "filename": "button_sousuo4.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_03.png",
+          "filename": "button_sousuosuo.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_04.png",
+          "filename": "Christmas2026.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_05.png",
+          "filename": "emoji_Dearner_quirky.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_06.png",
+          "filename": "emoji_Galaned_weak.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_07.png",
+          "filename": "emoji_Kael_tired.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_bp_garden_angenjie_pack.png",
+          "filename": "emoji_Kaya_confused.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_datulibao_TG2026_dk02.png",
+          "filename": "emoji_Tengyuan_surprise.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_king_of_hunting_03_bg.png",
+          "filename": "emoji_Tika_Wink.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_king_of_hunting_04_bg.png",
+          "filename": "equip_Darian_body.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_operationscenter_statue_0072_85.png",
+          "filename": "equip_Darian_helmet.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_operationscenter_statue_0072_86.png",
+          "filename": "equip_Darian_jewelry.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_thanking_qiandaotiao.png",
+          "filename": "equip_Darian_weapon.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_thanking_qiandaotiaoliang.png",
+          "filename": "equip_Hanna_body.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "img_waixian_gaizhuangche_ganenjie2611.png",
+          "filename": "equip_Hanna_helmet.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "item_guashi_ganenjie2611.png",
+          "filename": "equip_Hanna_jewelry.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "item_mingpian_ganenjie2611.png",
+          "filename": "equip_Hanna_weapon.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "mingpian_ganenjie2611.png",
+          "filename": "equip_Logan_body.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "res_img_thanking2026_battle.png",
+          "filename": "equip_Logan_helmet.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "Resthanking2026.png",
+          "filename": "equip_Logan_jewelry.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "thanking2026.png",
+          "filename": "equip_Logan_weapon.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "UI_mingpai_ganenjie2611.png",
+          "filename": "equip_Sasha_body.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "UI_Talk_qipao_ganenjie2611.png",
+          "filename": "equip_Sasha_helmet.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "UI_X14bg.png",
+          "filename": "equip_Sasha_jewelry.png",
           "active": false,
           "uses": []
         },
         {
-          "filename": "UIFormation_gaizhuangche_ganenjie2611.png",
+          "filename": "equip_Sasha_weapon.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_head_PoppyPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_head_YolandaPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_skin_Poppy.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_skin_PoppyPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_skin_Yolanda.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "hero_skin_YolandaPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_balloon_img_blue.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ICON_baohuzhaoChristmas2026.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas2026_collection.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas2026_collection_res.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "Icon_Christmas2026_entrance.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_2026_box_1.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_2026_box_2.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_2026_box_3.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_2026_socks.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_2026_title.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_Christmas_Store2026.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_luckyBalloon_01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ICON_mingpai_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "Icon_qiqiu3_Entrance_1.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ICON_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_skin_PoppyPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_skin_YolandaPlus.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ICON_Talk_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ICON_xingjunhen_Christmas2026.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "icon_zhanlijizeng.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_BG_mian_qiqiu2.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_03.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_04.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_06.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas2026_09.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bp_Christmas_2026_pack.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_bpChristmas_2026_tab.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_Christmas_dhsd_dk.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_Christmas_dhsd_dk02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_Christmas_dhsd_dk03.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_Christmas_qiandaotiao.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_Christmas_qiandaotiaoliang.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_11.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_13.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_14.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_15.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_16.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_18.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_23.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_24.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_26.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_7.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_daqiqiu_9.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_fangdajing.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_qiqiu3_Tab01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_qiqiu3_Tab02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_qiqiu4_Tab01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_qiqiu4_Tab02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_shaixuankuang.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_shaixuankuang_da.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_shaixuankuang_duigou.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_sousuo.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_sousuo2.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "img_waixian_gaizhuangche_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "item_guashi_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "item_mingpian_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_game_info02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_game_main01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_game_main02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_rank01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_rank02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_rank03.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_rank04.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_bg_record.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_btn_green.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_btn_next.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_btn_record.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_btn_yellow.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_img_change.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_tab_bg_main01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_tab_bg_main02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "LB_tag_free.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "mingpian_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ui_chouka_PoppyPlus_01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ui_chouka_PoppyPlus_02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ui_chouka_YolandaPlus_01.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "ui_chouka_YolandaPlus_02.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "UI_mingpai_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "UI_Talk_qipao_shengdanjie2612.png",
+          "active": false,
+          "uses": []
+        },
+        {
+          "filename": "UIFormation_gaizhuangche_shengdanjie2612.png",
           "active": false,
           "uses": []
         }

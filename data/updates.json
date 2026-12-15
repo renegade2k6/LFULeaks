@@ -10950,6 +10950,452 @@
           ]
         }
       ]
+    },
+    {
+      "update_id": "2026-12-15_05-22-29",
+      "manifest": {
+        "deferred": false,
+        "images_added": 49,
+        "reports": [
+          "version_summary.md",
+          "version_details.md",
+          "version_update_summary.md",
+          "new_images.md"
+        ],
+        "source": "gamedata",
+        "tables_added": 1,
+        "tables_changed": 54,
+        "tables_removed": 0
+      },
+      "confirmed_new": [
+        "Breeding Ranch (first seen 2026-12-07)",
+        "Breeding Rankings (first seen 2026-12-07)",
+        "Wasteland Citadel (first seen 2026-12-08)",
+        "[Hammer Guard] (first seen 2026-12-07)",
+        "[Hammer Guard] (first seen 2026-12-07)",
+        "[Crimson Falcon's Fury] (first seen 2026-12-07)",
+        "[Crimson Falcon's Fury] (first seen 2026-12-07)",
+        "Frosted Charge (first seen 2026-12-07)",
+        "Christmas Star Whisper (first seen 2026-12-07)",
+        "Cumulatively log in for {0} days (first seen 2026-12-07)",
+        "Sell {0} adult animals of any type (first seen 2026-12-07)",
+        "Have {0} offspring of any type reach adulthood (first seen 2026-12-07)",
+        "Have {0} offspring of any type reach adulthood (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Earned a total of {0} Sunshine Pasture friendship points during this event (first seen 2026-12-07)",
+        "Christmas Tree; (first seen 2026-12-07)",
+        "Christmas Tree; (first seen 2026-12-07)"
+      ],
+      "changed_existing": [
+        "Christmas Deluxe Bundle (first seen 2026-12-07)",
+        "Christmas Deluxe Bundle (first seen 2026-12-07)",
+        "Christmas Deluxe Bundle (first seen 2026-12-07)",
+        "Christmas Deluxe Bundle (first seen 2026-12-07)",
+        "Christmas Deluxe Bundle (first seen 2026-12-07)",
+        "Special Exchange Shop (first seen 2026-12-07)",
+        "Christmas Celebration (first seen 2026-12-07)",
+        "Lost Realm (first seen 2026-12-07)",
+        "Wool Shop (first seen 2026-12-10)",
+        "Malachite Sunbird;",
+        "Polar Citadel; (first seen 2026-12-07)",
+        "Canned Food; Desc=824000386 The production date on the label has long since blurred, but this can has outlasted most people's memories.",
+        "Yogurt; Desc=824000387 A mouthful of sweetness briefly recalls the days on the surface; only after swallowing does one remember that was already a long time ago.",
+        "Mushroom Skewers; Desc=824000388 Fungi grown deep in the cellar—no one dared to be the first to taste them, until someone was starving enough to hesitate no longer.",
+        "Herbal Soup; Desc=824000389 Bitter, but stops bleeding. A recipe passed down from the Wildlings Tribe, transcribed across generations in the Last Fortress.",
+        "Pumpkin Soup; Desc=824000390 The last batch of pumpkins in the cellar was stewed into a pot, specially reserved for the youngest child.",
+        "Stargazing Pie; Desc=824000391 The crust is crumbled, but the filling has the color of the starry sky. While eating it, some will look up at that small patch of sky through the vent.",
+        "Super Stew; Desc=824000392 There's everything in the pot: today's leftovers, tomorrow's hope, and a bit of courage from who knows where",
+        "Perfect Grilled Gopher; Desc=824000393 Gophers caught from the ventilation ducts. In an underground fortress, this is already a rare delicacy.",
+        "Barracks; Desc=824000402 Iron beds, rifles, footsteps on night watch... Every person sheltered here has lost something",
+        "Training Room; Desc=824000403 Sweat and blood mingle on the ground. Here, weakness only earns you the teeth of zombies.",
+        "Manor; Desc=824000404 An old pre-apocalypse mansion, modified into the leader's residence.",
+        "Power Generator; Desc=824000405 Once the fortress's heart generator malfunctions, the overseer orders emergency repairs, even if that means being swallowed by fire.",
+        "Laboratory; Desc=824000406 All cutting-edge tech inventions come from the laboratory."
+      ],
+      "groups": [
+        {
+          "title": "Other Linked Images",
+          "summary": "Images referenced by changed game data but not confidently grouped yet.",
+          "status": "Linked in game data",
+          "entries": [],
+          "images": [
+            {
+              "filename": "ICON_BuildingMoveCity_2701.png",
+              "active": true,
+              "uses": [
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "101001",
+                  "field": "Icon",
+                  "label": "Cosmetic #101001 - Icon"
+                },
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "101001",
+                  "field": "Picture",
+                  "label": "Cosmetic #101001 - Picture"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "400288",
+                  "field": "Icon",
+                  "label": "Item #400288 - Icon"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "400289",
+                  "field": "Icon",
+                  "label": "Item #400289 - Icon"
+                }
+              ]
+            },
+            {
+              "filename": "ICON_CardCollection_2612.png",
+              "active": true,
+              "uses": [
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "100130",
+                  "field": "Icon",
+                  "label": "Cosmetic #100130 - Icon"
+                },
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "100130",
+                  "field": "Picture",
+                  "label": "Cosmetic #100130 - Picture"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "400290",
+                  "field": "Icon",
+                  "label": "Item #400290 - Icon"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "400291",
+                  "field": "Icon",
+                  "label": "Item #400291 - Icon"
+                }
+              ]
+            },
+            {
+              "filename": "img_waixian_gaizhuangche_CardCollection2612.png",
+              "active": true,
+              "uses": [
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "600048",
+                  "field": "Icon",
+                  "label": "Cosmetic #600048 - Icon"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "420109",
+                  "field": "Icon",
+                  "label": "Item #420109 - Icon"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "420110",
+                  "field": "Icon",
+                  "label": "Item #420110 - Icon"
+                }
+              ]
+            },
+            {
+              "filename": "item_guashi_CardCollection2612.png",
+              "active": true,
+              "uses": [
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "1500038",
+                  "field": "Icon",
+                  "label": "Cosmetic #1500038 - Icon"
+                },
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "1500038",
+                  "field": "Picture",
+                  "label": "Cosmetic #1500038 - Picture"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "446078",
+                  "field": "Icon",
+                  "label": "Item #446078 - Icon"
+                },
+                {
+                  "table": "GoodsTable.json",
+                  "row_id": "446079",
+                  "field": "Icon",
+                  "label": "Item #446079 - Icon"
+                }
+              ]
+            },
+            {
+              "filename": "UIFormation_gaizhuangche_CardCollection2612.png",
+              "active": true,
+              "uses": [
+                {
+                  "table": "AppearanceTable.json",
+                  "row_id": "600048",
+                  "field": "Picture",
+                  "label": "Cosmetic #600048 - Picture"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unlinked_groups": [
+        {
+          "title": "Frame Rewards",
+          "summary": "Avatar frame and reward-frame assets linked to cosmetic or item data.",
+          "status": "Found but not active yet",
+          "entries": [],
+          "images": [
+            {
+              "filename": "icon_item_Frame_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_Frame_dongri2701_a.png",
+              "active": false,
+              "uses": []
+            }
+          ]
+        },
+        {
+          "title": "Unclassified Images",
+          "summary": "Images found in this update that are not linked to changed game data and do not have enough filename evidence for a stronger group.",
+          "status": "Found but not active yet",
+          "entries": [],
+          "images": [
+            {
+              "filename": "ActBigPictureGiftPackBGWinter2027.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_ba_tab.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_collect.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_collect_res.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_collect_res_model.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_collect_top.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_main.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_MarkShop.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_pack.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_singin_BP.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_singin_BP02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_singin_day01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_singin_day02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_store01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_store02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_task.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_bg_top.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_img_box.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_img_btn0.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_tab_btn01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_tab_btn02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_tab_btn03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ActWinter2027_tab_btn04.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_kace_001.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_kace_002.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_kace_003.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "cardCollect_bar_blue.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "cardCollect_bar_gold.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "cardCollect_bar_zuan.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_ActWinter2027_store.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_mingpai_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "ICON_Talk_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "Icon_winder_entrance.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_datulibao_sdj2025_dk02winder.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "img_waixian_gaizhuangche_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "item_guashi_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "item_mingpian_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "mingpian_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_mingpai_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UI_Talk_qipao_dongri2701.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "UIFormation_gaizhuangche_dongri2701.png",
+              "active": false,
+              "uses": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "archive": [
@@ -11203,6 +11649,15 @@
       "images": 389,
       "linked": 116,
       "tables": 47,
+      "source": "generated"
+    },
+    {
+      "date": "2026-12-15",
+      "href": "updates/2026-12-15/index.html",
+      "summary": "Grouped image and game-data status",
+      "images": 49,
+      "linked": 5,
+      "tables": 54,
       "source": "generated"
     }
   ]

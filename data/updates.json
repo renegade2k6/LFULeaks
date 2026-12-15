@@ -7337,63 +7337,28 @@
       ]
     },
     {
-      "update_id": "2026-12-15_06-09-20",
+      "update_id": "2026-12-01_05-15-09",
       "manifest": {
-        "images_added": 433,
+        "deferred": false,
+        "images_added": 389,
         "reports": [
           "version_summary.md",
           "version_details.md",
           "version_update_summary.md",
           "new_images.md"
         ],
-        "source": "android",
-        "tables_added": 10,
-        "tables_changed": 63,
+        "source": "gamedata",
+        "tables_added": 1,
+        "tables_changed": 47,
         "tables_removed": 0
       },
       "confirmed_new": [
-        "Lucky Balloon",
-        "Lucky Journey",
-        "Lucky Journey 2",
         "Jingle Snowland",
         "Jingle Snowland",
-        "Breeding Ranch",
-        "Breeding Rankings",
-        "CardTable #1  Images: img_meishi1.png (Pic)",
-        "CardTable #2  Images: img_meishi2.png (Pic)",
-        "CardTable #3  Images: img_meishi5.png (Pic)",
-        "CardTable #4  Images: img_meishi3.png (Pic)",
-        "CardTable #5  Images: img_meishi4.png (Pic)",
-        "CardTable #6  Images: img_meishi6.png (Pic)",
-        "CardTable #7  Images: img_meishi1_7.png (Pic)",
-        "CardTable #8  Images: img_meishi8.png (Pic)",
-        "CardTable #9  Images: img_jianzhu2.png (Pic)",
-        "CardTable #10  Images: img_jianzhu1.png (Pic)",
-        "CardTable #11  Images: img_jianzhu4.png (Pic)",
-        "CardTable #12  Images: img_jianzhu3.png (Pic)",
-        "CardTable #13  Images: img_jianzhu5.png (Pic)",
-        "CardTable #14  Images: img_jianzhu7.png (Pic)",
-        "CardTable #15  Images: img_jianzhu6.png (Pic)",
-        "CardTable #16  Images: img_jianzhu8.png (Pic)",
-        "CardTable #17  Images: img_jiangshi1.png (Pic)",
-        "CardTable #18  Images: img_jiangshi2.png (Pic)",
-        "CardTable #19  Images: img_jiangshi3.png (Pic)",
-        "CardTable #20  Images: img_jiangshi4.png (Pic)",
-        "CardTable #21  Images: img_jiangshi5.png (Pic)",
-        "CardTable #22  Images: img_jiangshi6.png (Pic)",
-        "CardTable #23  Images: img_jiangshi7.png (Pic)",
-        "... 193 more evidence rows not shown"
+        "Jingle Snowland"
       ],
       "changed_existing": [
-        "Christmas Deluxe Bundle",
-        "Christmas Deluxe Bundle",
-        "Christmas Deluxe Bundle",
-        "Christmas Deluxe Bundle",
-        "Christmas Deluxe Bundle",
-        "Special Exchange Shop",
-        "Christmas Celebration",
-        "Lost Realm",
-        "Wool Shop",
+        "Artifact Journey",
         "Kid · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.  Images: bust_sheep_1_1.png (BustPic), bust_sheep_1_2.png (BustPic2), head_sheep_1_1.png (HeadPic)",
         "Adult · White Goat; Desc=821300014 A common White Goat with a short growth time, a breed seen everywhere.  Images: bust_sheep_2_1.png (BustPic), bust_sheep_2_2.png (BustPic2), head_sheep_2_1.png (HeadPic)",
         "Kid · Black Goat; Desc=821300015 A rare black goat. It has a short growth time and a relatively low buyback value.  Images: bust_sheep_1_3.png (BustPic), bust_sheep_1_4.png (BustPic2), head_sheep_1_3.png (HeadPic)",
@@ -7404,11 +7369,19 @@
         "Adult · Brown Spotted Goat; Desc=821300017 A precious brown spotted goat. It has a long growth time and a relatively high acquisition value.  Images: bust_sheep_2_7.png (BustPic), bust_sheep_2_8.png (BustPic2), head_sheep_2_7.png (HeadPic)",
         "Kid · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.  Images: bust_sheep_1_10.png (BustPic2), bust_sheep_1_9.png (BustPic), head_sheep_1_9.png (HeadPic)",
         "Adult · Rainbow Goat; Desc=821300018 The legendary Rainbow Goat has a long growth time and a very high purchase price.  Images: bust_sheep_2_10.png (BustPic2), bust_sheep_2_9.png (BustPic), head_sheep_2_9.png (HeadPic)",
-        "Ame no Mura Kumo",
-        "Lucky Hat",
-        "Noble Robe",
-        "Jade Hairpin",
-        "M16"
+        "Canned Food; Desc=824000386 The production date on the label has long since blurred, but this can has outlasted most people's memories.  Images: img_meishi1.png (Pic)",
+        "Yogurt; Desc=824000387 A mouthful of sweetness briefly recalls the days on the surface; only after swallowing does one remember that was already a long time ago.  Images: img_meishi2.png (Pic)",
+        "Mushroom Skewers; Desc=824000388 Fungi grown deep in the cellar—no one dared to be the first to taste them, until someone was starving enough to hesitate no longer.  Images: img_meishi5.png (Pic)",
+        "Herbal Soup; Desc=824000389 Bitter, but stops bleeding. A recipe passed down from the Wildlings Tribe, transcribed across generations in the Last Fortress.  Images: img_meishi3.png (Pic)",
+        "Pumpkin Soup; Desc=824000390 The last batch of pumpkins in the cellar was stewed into a pot, specially reserved for the youngest child.  Images: img_meishi4.png (Pic)",
+        "Stargazing Pie; Desc=824000391 The crust is crumbled, but the filling has the color of the starry sky. While eating it, some will look up at that small patch of sky through the vent.  Images: img_meishi6.png (Pic)",
+        "Super Stew; Desc=824000392 There's everything in the pot: today's leftovers, tomorrow's hope, and a bit of courage from who knows where  Images: img_meishi1_7.png (Pic)",
+        "Perfect Grilled Gopher; Desc=824000393 Gophers caught from the ventilation ducts. In an underground fortress, this is already a rare delicacy.  Images: img_meishi8.png (Pic)",
+        "Barracks; Desc=824000402 Iron beds, rifles, footsteps on night watch... Every person sheltered here has lost something  Images: img_jianzhu2.png (Pic)",
+        "Training Room; Desc=824000403 Sweat and blood mingle on the ground. Here, weakness only earns you the teeth of zombies.  Images: img_jianzhu1.png (Pic)",
+        "Manor; Desc=824000404 An old pre-apocalypse mansion, modified into the leader's residence.  Images: img_jianzhu4.png (Pic)",
+        "Power Generator; Desc=824000405 Once the fortress's heart generator malfunctions, the overseer orders emergency repairs, even if that means being swallowed by fire.  Images: img_jianzhu3.png (Pic)",
+        "Laboratory; Desc=824000406 All cutting-edge tech inventions come from the laboratory.  Images: img_jianzhu5.png (Pic)"
       ],
       "groups": [
         {
@@ -7443,18 +7416,6 @@
           "status": "Linked in game data",
           "entries": [],
           "images": [
-            {
-              "filename": "banner_card_tab.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "Activity_panelTable.json",
-                  "row_id": "273254",
-                  "field": "ActivityBanner",
-                  "label": "Event panel #273254 - ActivityBanner"
-                }
-              ]
-            },
             {
               "filename": "bust_sheep_1_1.png",
               "active": true,
@@ -7708,18 +7669,6 @@
               ]
             },
             {
-              "filename": "card_bp_bg.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "Activity_panelTable.json",
-                  "row_id": "273254",
-                  "field": "BgPic",
-                  "label": "Event panel #273254 - BgPic"
-                }
-              ]
-            },
-            {
               "filename": "card_bt_chouka02.png",
               "active": true,
               "uses": [
@@ -7740,30 +7689,6 @@
                   "row_id": "1",
                   "field": "BoxIcon",
                   "label": "Card poolTable #1 - BoxIcon"
-                }
-              ]
-            },
-            {
-              "filename": "card_icon_chouka.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "99001001",
-                  "field": "Icon",
-                  "label": "Item #99001001 - Icon"
-                }
-              ]
-            },
-            {
-              "filename": "card_icon_hecheng.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "99001002",
-                  "field": "Icon",
-                  "label": "Item #99001002 - Icon"
                 }
               ]
             },
@@ -8080,60 +8005,6 @@
               ]
             },
             {
-              "filename": "ICON_BuildingMoveCity_2701.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "101001",
-                  "field": "Icon",
-                  "label": "Cosmetic #101001 - Icon"
-                },
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "101001",
-                  "field": "Picture",
-                  "label": "Cosmetic #101001 - Picture"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "400288",
-                  "field": "Icon",
-                  "label": "Item #400288 - Icon"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "400289",
-                  "field": "Icon",
-                  "label": "Item #400289 - Icon"
-                }
-              ]
-            },
-            {
-              "filename": "icon_card_bg.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "8999826",
-                  "field": "Icon",
-                  "label": "Item #8999826 - Icon"
-                }
-              ]
-            },
-            {
-              "filename": "icon_card_bp_box.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "8999825",
-                  "field": "Icon",
-                  "label": "Item #8999825 - Icon"
-                }
-              ]
-            },
-            {
               "filename": "Icon_card_img_kazuxiangqing_3.png",
               "active": true,
               "uses": [
@@ -8146,36 +8017,6 @@
               ]
             },
             {
-              "filename": "ICON_CardCollection_2612.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "100130",
-                  "field": "Icon",
-                  "label": "Cosmetic #100130 - Icon"
-                },
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "100130",
-                  "field": "Picture",
-                  "label": "Cosmetic #100130 - Picture"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "400290",
-                  "field": "Icon",
-                  "label": "Item #400290 - Icon"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "400291",
-                  "field": "Icon",
-                  "label": "Item #400291 - Icon"
-                }
-              ]
-            },
-            {
               "filename": "icon_kaji_2.png",
               "active": true,
               "uses": [
@@ -8184,24 +8025,6 @@
                   "row_id": "1",
                   "field": "Pic",
                   "label": "Card seriesTable #1 - Pic"
-                }
-              ]
-            },
-            {
-              "filename": "image_shijietanchuang_tongyong1_BG_Christmas2026.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "Activity_panelTable.json",
-                  "row_id": "10160219",
-                  "field": "BgPic",
-                  "label": "Event panel #10160219 - BgPic"
-                },
-                {
-                  "table": "Activity_panelTable.json",
-                  "row_id": "10160220",
-                  "field": "BgPic",
-                  "label": "Event panel #10160220 - BgPic"
                 }
               ]
             },
@@ -9550,30 +9373,6 @@
               ]
             },
             {
-              "filename": "img_waixian_gaizhuangche_CardCollection2612.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "600048",
-                  "field": "Icon",
-                  "label": "Cosmetic #600048 - Icon"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "420109",
-                  "field": "Icon",
-                  "label": "Item #420109 - Icon"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "420110",
-                  "field": "Icon",
-                  "label": "Item #420110 - Icon"
-                }
-              ]
-            },
-            {
               "filename": "img_yiyongjun1.png",
               "active": true,
               "uses": [
@@ -9764,186 +9563,6 @@
                   "label": "CardTable #48 - Pic"
                 }
               ]
-            },
-            {
-              "filename": "item_guashi_CardCollection2612.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "1500038",
-                  "field": "Icon",
-                  "label": "Cosmetic #1500038 - Icon"
-                },
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "1500038",
-                  "field": "Picture",
-                  "label": "Cosmetic #1500038 - Picture"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "446078",
-                  "field": "Icon",
-                  "label": "Item #446078 - Icon"
-                },
-                {
-                  "table": "GoodsTable.json",
-                  "row_id": "446079",
-                  "field": "Icon",
-                  "label": "Item #446079 - Icon"
-                }
-              ]
-            },
-            {
-              "filename": "UI_image_shijietanchuang_MonsterHeadty01_Christmas2026.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700202",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700202 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700203",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700203 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700204",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700204 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700205",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700205 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700206",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700206 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700207",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700207 - IconBody"
-                },
-                {
-                  "table": "Field_monsterTable.json",
-                  "row_id": "700208",
-                  "field": "IconBody",
-                  "label": "Field monsterTable #700208 - IconBody"
-                }
-              ]
-            },
-            {
-              "filename": "UI_image_shijietanchuang_MonsterHeadty02_Christmas2026.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13078",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13078 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13079",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13079 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13080",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13080 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13081",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13081 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13082",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13082 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13083",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13083 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13084",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13084 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13085",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13085 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13086",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13086 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13087",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13087 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13088",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13088 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13089",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13089 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13090",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13090 - BoxBanner"
-                },
-                {
-                  "table": "Festive_bossTable.json",
-                  "row_id": "13091",
-                  "field": "BoxBanner",
-                  "label": "Festive bossTable #13091 - BoxBanner"
-                }
-              ]
-            },
-            {
-              "filename": "UIFormation_gaizhuangche_CardCollection2612.png",
-              "active": true,
-              "uses": [
-                {
-                  "table": "AppearanceTable.json",
-                  "row_id": "600048",
-                  "field": "Picture",
-                  "label": "Cosmetic #600048 - Picture"
-                }
-              ]
             }
           ]
         }
@@ -9955,16 +9574,6 @@
           "status": "Found but not active yet",
           "entries": [],
           "images": [
-            {
-              "filename": "icon_item_Frame_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "UI_Frame_dongri2701_a.png",
-              "active": false,
-              "uses": []
-            },
             {
               "filename": "UI_Frame_FarmSheep_b.png",
               "active": false,
@@ -9979,122 +9588,7 @@
           "entries": [],
           "images": [
             {
-              "filename": "ActBigPictureGiftPackBGWinter2027.png",
-              "active": false,
-              "uses": []
-            },
-            {
               "filename": "ActFarm_bg_main.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_ba_tab.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_collect.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_collect_res.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_collect_res_model.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_collect_top.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_main.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_MarkShop.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_pack.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_singin_BP.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_singin_BP02.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_singin_day01.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_singin_day02.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_store01.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_store02.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_task.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_bg_top.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_img_box.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_img_btn0.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_tab_btn01.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_tab_btn02.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_tab_btn03.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ActWinter2027_tab_btn04.png",
               "active": false,
               "uses": []
             },
@@ -10214,6 +9708,11 @@
               "uses": []
             },
             {
+              "filename": "banner_card_tab.png",
+              "active": false,
+              "uses": []
+            },
+            {
               "filename": "banner_libao_card_img_1.png",
               "active": false,
               "uses": []
@@ -10230,6 +9729,11 @@
             },
             {
               "filename": "banner_Sheep_Tycoon_Gift_Pack_3.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "bg_Christmas2026_collection.png",
               "active": false,
               "uses": []
             },
@@ -10419,6 +9923,11 @@
               "uses": []
             },
             {
+              "filename": "card_bp_bg.png",
+              "active": false,
+              "uses": []
+            },
+            {
               "filename": "card_bp_img01.png",
               "active": false,
               "uses": []
@@ -10554,6 +10063,16 @@
               "uses": []
             },
             {
+              "filename": "card_icon_chouka.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_icon_hecheng.png",
+              "active": false,
+              "uses": []
+            },
+            {
               "filename": "card_icon_jiacheng.png",
               "active": false,
               "uses": []
@@ -10629,22 +10148,27 @@
               "uses": []
             },
             {
+              "filename": "card_img_jindu01.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_jindu02.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_jindu03.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "card_img_jindu04.png",
+              "active": false,
+              "uses": []
+            },
+            {
               "filename": "card_img_kace.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "card_img_kace_001.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "card_img_kace_002.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "card_img_kace_003.png",
               "active": false,
               "uses": []
             },
@@ -10685,21 +10209,6 @@
             },
             {
               "filename": "card_img_xuanzhong_jian.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "cardCollect_bar_blue.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "cardCollect_bar_gold.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "cardCollect_bar_zuan.png",
               "active": false,
               "uses": []
             },
@@ -10859,7 +10368,12 @@
               "uses": []
             },
             {
-              "filename": "icon_ActWinter2027_store.png",
+              "filename": "icon_card_bg.png",
+              "active": false,
+              "uses": []
+            },
+            {
+              "filename": "icon_card_bp_box.png",
               "active": false,
               "uses": []
             },
@@ -10885,11 +10399,6 @@
             },
             {
               "filename": "Icon_card_img_new.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ICON_dongri2701.png",
               "active": false,
               "uses": []
             },
@@ -10930,11 +10439,6 @@
             },
             {
               "filename": "icon_liaotian_zyqz.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "ICON_mingpai_dongri2701.png",
               "active": false,
               "uses": []
             },
@@ -11014,12 +10518,7 @@
               "uses": []
             },
             {
-              "filename": "ICON_Talk_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "Icon_winder_entrance.png",
+              "filename": "image_shijietanchuang_tongyong1_BG_Christmas2026.png",
               "active": false,
               "uses": []
             },
@@ -11030,11 +10529,6 @@
             },
             {
               "filename": "img_bp_Card_2026_pack.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "img_datulibao_sdj2025_dk02winder.png",
               "active": false,
               "uses": []
             },
@@ -11289,11 +10783,6 @@
               "uses": []
             },
             {
-              "filename": "img_waixian_gaizhuangche_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
               "filename": "img_yangyang01.png",
               "active": false,
               "uses": []
@@ -11389,16 +10878,6 @@
               "uses": []
             },
             {
-              "filename": "item_guashi_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "item_mingpian_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
               "filename": "LB_bg_game_info01.png",
               "active": false,
               "uses": []
@@ -11410,11 +10889,6 @@
             },
             {
               "filename": "line_Sheep_Raising_Tycoon_1.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "mingpian_dongri2701.png",
               "active": false,
               "uses": []
             },
@@ -11464,17 +10938,12 @@
               "uses": []
             },
             {
-              "filename": "UI_mingpai_dongri2701.png",
+              "filename": "UI_image_shijietanchuang_MonsterHeadty01_Christmas2026.png",
               "active": false,
               "uses": []
             },
             {
-              "filename": "UI_Talk_qipao_dongri2701.png",
-              "active": false,
-              "uses": []
-            },
-            {
-              "filename": "UIFormation_gaizhuangche_dongri2701.png",
+              "filename": "UI_image_shijietanchuang_MonsterHeadty02_Christmas2026.png",
               "active": false,
               "uses": []
             }
@@ -11728,12 +11197,12 @@
       "source": "generated"
     },
     {
-      "date": "2026-12-15",
-      "href": "updates/2026-12-15/index.html",
+      "date": "2026-12-01",
+      "href": "updates/2026-12-01/index.html",
       "summary": "Grouped image and game-data status",
-      "images": 433,
-      "linked": 130,
-      "tables": 63,
+      "images": 389,
+      "linked": 116,
+      "tables": 47,
       "source": "generated"
     }
   ]
